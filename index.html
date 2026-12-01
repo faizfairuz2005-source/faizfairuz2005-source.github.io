@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portofolio Software & Web Developer — Membangun aplikasi web yang cepat, bersih, skalabel, dan berfokus pada pengalaman pengguna." />
+  <title>Muhammad Faiz Fairuuz — Software & Web Developer</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Favicon SVG Inline -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D4ED8'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700' font-size='15'%3EMF%3C/text%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Skip Link untuk Aksesibilitas -->
+  <a href="#main-content" class="skip-link">Langsung ke konten utama</a>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#hero" class="brand" aria-label="Beranda Muhammad Faiz Fairuuz">
+        <span class="brand__mark" aria-hidden="true">MF</span>
+        <span class="brand__name">Muhammad Faiz Fairuuz</span>
+      </a>
+
+      <nav class="nav" aria-label="Navigasi utama">
+        <ul class="nav__list">
+          <li><a href="#tentang" class="nav__link">Tentang</a></li>
+          <li><a href="#keahlian" class="nav__link">Keahlian</a></li>
+          <li><a href="#proyek" class="nav__link">Proyek</a></li>
+          <li><a href="#pengalaman" class="nav__link">Pengalaman</a></li>
+          <li><a href="#kontak" class="nav__link">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="#kontak" class="btn btn--primary btn--sm">Hubungi Saya</a>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <div class="container mobile-menu__inner">
+        <a href="#tentang" class="mobile-menu__link">Tentang</a>
+        <a href="#keahlian" class="mobile-menu__link">Keahlian</a>
+        <a href="#proyek" class="mobile-menu__link">Proyek</a>
+        <a href="#pengalaman" class="mobile-menu__link">Pengalaman</a>
+        <a href="#kontak" class="mobile-menu__link">Kontak</a>
+        <a href="#kontak" class="btn btn--primary btn--full">Hubungi Saya</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero__bg-pattern" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="status-badge">
+            <span class="status-badge__dot" aria-hidden="true"></span>
+            <span>Tersedia untuk proyek &amp; kolaborasi</span>
+          </div>
+
+          <h1 class="hero__title">
+            Hai, saya <span class="text-accent">Muhammad Faiz Fairuuz</span>
+          </h1>
+
+          <p class="hero__role"><span class="hero__role-slash" aria-hidden="true">//</span> Full-Stack Web Developer</p>
+
+          <p class="hero__subtitle">
+            Mahasiswa Informatika di <strong>UIN Sultan Maulana Hasanuddin Banten</strong> yang berfokus pada pengembangan aplikasi web modern menggunakan Next.js, TypeScript, Tailwind CSS, dan Supabase.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#proyek" class="btn btn--primary">
+              <span>Lihat Proyek</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <button type="button" class="btn btn--outline" id="copyEmailHero">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+              </svg>
+              <span>Salin Email</span>
+            </button>
+          </div>
+
+          <div class="hero__meta">
+            <div class="hero__socials">
+              <a href="https://github.com/faizfairuz2005-source" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+                <span>GitHub</span>
+              </a>
+              <span class="hero__location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                Cilegon, Banten
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual Card di sisi kanan Hero -->
+        <div class="hero__visual">
+          <div class="profile-card">
+            <div class="profile-card__header">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="profile-card__filename">developer.config.ts</span>
+            </div>
+
+            <div class="profile-card__identity">
+              <img
+                src="assets/images/profile.jpg"
+                alt="Foto profil Muhammad Faiz Fairuuz"
+                class="profile-card__avatar"
+                width="64"
+                height="64"
+              />
+              <div>
+                <p class="profile-card__name">Muhammad Faiz Fairuuz</p>
+                <p class="profile-card__role">Full-Stack Web Developer · UIN SMH Banten</p>
+              </div>
+            </div>
+
+            <div class="profile-card__code">
+<pre><code><span class="tok-kw">export const</span> <span class="tok-var">developer</span> = {
+  <span class="tok-key">nama</span>: <span class="tok-str">"Muhammad Faiz Fairuuz"</span>,
+  <span class="tok-key">peran</span>: <span class="tok-str">"Full-Stack Web Developer"</span>,
+  <span class="tok-key">fokus</span>: [
+    <span class="tok-str">"Web Performance"</span>,
+    <span class="tok-str">"Clean Architecture"</span>,
+    <span class="tok-str">"Design Systems"</span>
+  ],
+  <span class="tok-key">pengalaman</span>: <span class="tok-num">"5 Bulan (Magang)"</span>,
+  <span class="tok-key">status</span>: <span class="tok-str">"Open to Work"</span>
+};</code></pre>
+            </div>
+
+            <div class="profile-card__stats">
+              <div class="stat-item">
+                <span class="stat-item__value">5 Bln</span>
+                <span class="stat-item__label">Pengalaman Magang</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-item__value">1</span>
+                <span class="stat-item__label">Proyek Magang</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-item__value">Siap</span>
+                <span class="stat-item__label">Untuk Proyek</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang Saya -->
+    <section class="section section--tinted" id="tentang">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">Tentang Saya</span>
+          <h2 class="section__title">Mengubah ide kompleks menjadi antarmuka yang intuitif dan kode yang terstruktur.</h2>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__story reveal">
+            <p>
+              Saya adalah pengembang perangkat lunak dengan fokus pada pengembangan web modern. Melalui pengalaman magang selama 5 bulan di PT Baraka Media Solusi, saya terbiasa berkolaborasi dalam tim untuk membangun aplikasi berbasis web mulai dari perancangan antarmuka hingga integrasi sistem.
+            </p>
+            <p>
+              Bagi saya, perangkat lunak yang baik bukan hanya berjalan tanpa error, tetapi juga mudah dirawat oleh tim, responsif di semua perangkat, dan memberikan pengalaman yang nyaman bagi pengguna akhir.
+            </p>
+            <div class="about__highlights">
+              <div class="highlight-box">
+                <div class="highlight-box__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="highlight-box__title">Performa Optimal</h3>
+                  <p class="highlight-box__desc">Fokus pada Core Web Vitals, bundle efisien, dan query database yang cepat.</p>
+                </div>
+              </div>
+              <div class="highlight-box">
+                <div class="highlight-box__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path>
+                    <path d="m9 12 2 2 4-4"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="highlight-box__title">Kode Teruji &amp; Rapi</h3>
+                  <p class="highlight-box__desc">Menerapkan type-safety, clean code, serta automated testing di setiap rilis.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="about__card reveal" aria-label="Ringkasan informasi personal">
+            <div class="about__profile">
+              <img
+                src="assets/images/profile.jpg"
+                alt="Foto Muhammad Faiz Fairuuz"
+                class="about__avatar"
+                width="68"
+                height="68"
+                loading="lazy"
+              />
+              <div>
+                <h3 class="about__card-title">Ringkasan Profil</h3>
+                <p class="about__card-sub">Full-Stack Web Developer</p>
+              </div>
+            </div>
+            <dl class="info-list">
+              <div class="info-list__row">
+                <dt>Nama Lengkap</dt>
+                <dd>Muhammad Faiz Fairuuz</dd>
+              </div>
+              <div class="info-list__row">
+                <dt>Spesialisasi</dt>
+                <dd>Full-Stack &amp; Frontend Web</dd>
+              </div>
+              <div class="info-list__row">
+                <dt>Domisili</dt>
+                <dd>Cilegon, Banten</dd>
+              </div>
+              <div class="info-list__row">
+                <dt>Bahasa</dt>
+                <dd>Indonesia (Aktif), Inggris (Profesional)</dd>
+              </div>
+              <div class="info-list__row">
+                <dt>Email</dt>
+                <dd><a href="mailto:faizfairuz2005@gmail.com" class="inline-link">faizfairuz2005@gmail.com</a></dd>
+              </div>
+              <div class="info-list__row">
+                <dt>Telepon</dt>
+                <dd><a href="tel:+6281319488895" class="inline-link">081319488895</a></dd>
+              </div>
+            </dl>
+            <a href="#kontak" class="btn btn--outline btn--full">Diskusikan Proyek</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Keahlian / Tech Stack -->
+    <section class="section" id="keahlian">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">Keahlian Teknis</span>
+          <h2 class="section__title">Teknologi yang saya gunakan sehari-hari</h2>
+          <p class="section__desc">Kombinasi ekosistem modern untuk membangun produk digital yang stabil, aman, dan mudah dikembangkan.</p>
+        </div>
+
+        <div class="skills__grid">
+          <article class="skill-card reveal">
+            <div class="skill-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3 class="skill-card__title">Frontend Development</h3>
+            <p class="skill-card__desc">Antarmuka responsif, aksesibel, dan interaktif dengan perhatian tinggi pada detail visual.</p>
+            <ul class="tag-list">
+              <li>Next.js 15 (App Router)</li>
+              <li>TypeScript</li>
+              <li>Tailwind CSS 4</li>
+              <li>HTML5 &amp; CSS3</li>
+              <li>JavaScript (ES6+)</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="20" height="8" x="2" y="2" rx="2" ry="2"></rect>
+                <rect width="20" height="8" x="2" y="14" rx="2" ry="2"></rect>
+                <line x1="6" x2="6.01" y1="6" y2="6"></line>
+                <line x1="6" x2="6.01" y1="18" y2="18"></line>
+              </svg>
+            </div>
+            <h3 class="skill-card__title">Backend &amp; Fitur Sistem</h3>
+            <p class="skill-card__desc">Implementasi autentikasi aman, kontrol akses berbasis peran, pencatatan audit, serta integrasi ekspor &amp; cetak.</p>
+            <ul class="tag-list">
+              <li>Supabase Auth &amp; RLS</li>
+              <li>RBAC (Granular Roles)</li>
+              <li>Audit Logging</li>
+              <li>ESC/POS Printing</li>
+              <li>Excel Export</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+              </svg>
+            </div>
+            <h3 class="skill-card__title">Database &amp; Cloud</h3>
+            <p class="skill-card__desc">Pengelolaan basis data relasional, perancangan skema tabel, kueri SQL, serta integrasi backend cloud.</p>
+            <ul class="tag-list">
+              <li>Supabase</li>
+              <li>PostgreSQL</li>
+              <li>DBeaver</li>
+              <li>SQL</li>
+              <li>JSON Storage (Prototipe)</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+              </svg>
+            </div>
+            <h3 class="skill-card__title">Engineering &amp; Praktik</h3>
+            <p class="skill-card__desc">Menjaga struktur kode tetap rapi, mudah dikembangkan, dan siap digunakan lintas perangkat.</p>
+            <ul class="tag-list">
+              <li>Git &amp; GitHub</li>
+              <li>Installable PWA</li>
+              <li>Responsive Design</li>
+              <li>Validasi Alur Bisnis</li>
+              <li>Clean Architecture</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyek Unggulan -->
+    <section class="section section--tinted" id="proyek">
+      <div class="container">
+        <div class="section__header section__header--row reveal">
+          <div>
+            <span class="section__eyebrow">Portofolio Pilihan</span>
+            <h2 class="section__title">Proyek Unggulan</h2>
+            <p class="section__desc">Proyek aplikasi web full-stack yang saya kembangkan selama program magang, mencakup desain antarmuka, arsitektur hybrid, hingga integrasi basis data.</p>
+          </div>
+
+          <div class="filter-group" role="tablist" aria-label="Filter kategori proyek" id="projectFilters">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">Semua</button>
+            <button type="button" class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack</button>
+            <button type="button" class="filter-btn" data-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+            <button type="button" class="filter-btn" data-filter="backend" role="tab" aria-selected="false">Backend / API</button>
+          </div>
+        </div>
+
+        <!-- Grid proyek dirender oleh js/main.js dari data.js agar mudah dikelola -->
+        <div class="projects__grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Pengalaman & Pendidikan -->
+    <section class="section" id="pengalaman">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">Rekam Jejak</span>
+          <h2 class="section__title">Pengalaman Kerja &amp; Pendidikan</h2>
+        </div>
+
+        <div class="timeline-layout">
+          <div class="timeline reveal">
+            <article class="timeline-item">
+              <div class="timeline-item__marker" aria-hidden="true"></div>
+              <div class="timeline-item__content">
+                <div class="timeline-item__top">
+                  <span class="timeline-item__period">9 Februari 2026 — 9 Juli 2026 (5 Bulan)</span>
+                  <span class="timeline-item__badge">Magang</span>
+                </div>
+                <h3 class="timeline-item__role">Software / Web Developer Intern</h3>
+                <p class="timeline-item__company">PT Baraka Media Solusi</p>
+                <ul class="timeline-item__list">
+                  <li>Membangun <strong>MultiStock</strong> (Multi-store Inventory &amp; POS System) menggunakan Next.js 15 (App Router), TypeScript, dan Tailwind CSS 4 sebagai PWA.</li>
+                  <li>Mengimplementasikan pelacakan mutasi stok multi-toko, kasir POS dengan cetak struk thermal ESC/POS, manajemen pelanggan/supplier, dan laporan laba-rugi ekspor Excel.</li>
+                  <li>Merancang keamanan 5-role RBAC granular, audit logging, serta integrasi Supabase (Auth, Postgres, RLS) dengan penyimpanan JSON lokal pada tahap validasi alur bisnis.</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <aside class="education-panel reveal" aria-label="Pendidikan dan Sertifikasi">
+            <div class="edu-card">
+              <span class="edu-card__tag">Pendidikan</span>
+              <h3 class="edu-card__title">S1 Informatika</h3>
+              <p class="edu-card__place">UIN SMH Banten · 2023 — Sekarang</p>
+              <p class="edu-card__detail">Mahasiswa aktif Jurusan Informatika sejak 2023 di UIN Sultan Maulana Hasanuddin Banten dengan fokus pengembangan pada rekayasa perangkat lunak dan aplikasi web.</p>
+            </div>
+
+            <div class="edu-card">
+              <span class="edu-card__tag">Sertifikasi Kompetensi</span>
+              <ul class="cert-list">
+                <li>
+                  <strong>Belajar Dasar Pemrograman JavaScript</strong>
+                  <span>Dicoding Indonesia · 14 Des 2025 — 14 Des 2028</span>
+                  <a href="https://www.dicoding.com/certificates/JLX15EOV5Z72" target="_blank" rel="noopener noreferrer" class="cert-list__link">Verifikasi · JLX15EOV5Z72 &nearr;</a>
+                </li>
+                <li>
+                  <strong>Belajar Dasar Cloud dan Gen AI di AWS</strong>
+                  <span>Dicoding Indonesia · 09 Des 2025 — 09 Des 2028</span>
+                  <a href="https://www.dicoding.com/certificates/EYX4KEWQ5PDL" target="_blank" rel="noopener noreferrer" class="cert-list__link">Verifikasi · EYX4KEWQ5PDL &nearr;</a>
+                </li>
+                <li>
+                  <strong>Belajar Back-End Pemula dengan JavaScript</strong>
+                  <span>Dicoding Indonesia · 29 Okt 2025 — 29 Okt 2028</span>
+                  <a href="https://www.dicoding.com/certificates/ERZR22Q02PYV" target="_blank" rel="noopener noreferrer" class="cert-list__link">Verifikasi · ERZR22Q02PYV &nearr;</a>
+                </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section class="section section--tinted" id="kontak">
+      <div class="container">
+        <div class="contact__wrapper reveal">
+          <div class="contact__info">
+            <span class="section__eyebrow">Mari Terhubung</span>
+            <h2 class="section__title">Punya proyek atau peluang kolaborasi?</h2>
+            <p class="section__desc">
+              Saya terbuka untuk peluang kolaborasi, proyek freelance, maupun kesempatan pengembangan karier di bidang web development. Kirim pesan Anda dan saya akan membalas secepatnya.
+            </p>
+
+            <div class="contact__cards">
+              <div class="contact-method">
+                <div class="contact-method__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </div>
+                <div class="contact-method__body">
+                  <span class="contact-method__label">Email Langsung</span>
+                  <strong class="contact-method__value">faizfairuz2005@gmail.com</strong>
+                </div>
+                <button type="button" class="btn btn--ghost btn--sm" id="copyEmailContact">Salin</button>
+              </div>
+
+              <div class="contact-method">
+                <div class="contact-method__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </div>
+                <div class="contact-method__body">
+                  <span class="contact-method__label">Telepon / WhatsApp</span>
+                  <a href="tel:+6281319488895" class="contact-method__value inline-link">081319488895</a>
+                </div>
+                <button type="button" class="btn btn--ghost btn--sm" id="copyPhoneContact">Salin</button>
+              </div>
+
+              <div class="contact-method">
+                <div class="contact-method__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                    <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                  </svg>
+                </div>
+                <div class="contact-method__body">
+                  <span class="contact-method__label">GitHub</span>
+                  <a href="https://github.com/faizfairuz2005-source" target="_blank" rel="noopener noreferrer" class="contact-method__value inline-link">github.com/faizfairuz2005-source</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact__form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="senderName" class="form-label">Nama Lengkap</label>
+              <input type="text" id="senderName" name="name" class="form-input" placeholder="Masukkan nama Anda" required />
+              <span class="form-error" id="nameError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="senderEmail" class="form-label">Alamat Email</label>
+              <input type="email" id="senderEmail" name="email" class="form-input" placeholder="nama@perusahaan.com" required />
+              <span class="form-error" id="emailError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="senderMessage" class="form-label">Pesan / Detail Proyek</label>
+              <textarea id="senderMessage" name="message" rows="4" class="form-input form-textarea" placeholder="Ceritakan kebutuhan atau proyek yang ingin Anda bangun..." required></textarea>
+              <span class="form-error" id="messageError" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">
+              <span>Kirim Pesan</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" x2="11" y1="2" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+            <p class="form-note">Formulir ini menampilkan simulasi pengiriman pesan secara lokal (siap dihubungkan ke Formspree/EmailJS atau API backend Anda).</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__mark brand__mark--sm" aria-hidden="true">MF</span>
+        <span>&copy; <span id="currentYear">2026</span> Muhammad Faiz Fairuuz. Dibangun dengan HTML, CSS &amp; JavaScript.</span>
+      </div>
+      <a href="#hero" class="footer__top">
+        <span>Kembali ke atas</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m18 15-6-6-6 6"></path>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Modal Detail Proyek -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" id="modalCloseBtn" aria-label="Tutup detail proyek">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+      <div class="modal__body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
